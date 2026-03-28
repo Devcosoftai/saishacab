@@ -1,0 +1,6 @@
+/home/aniket/projects/mobile-app/saishacab/android/app/.cxx/RelWithDebInfo/384k1ww6/x86_64/CMakeFiles/appmodules.dir
+/home/aniket/projects/mobile-app/saishacab/android/app/.cxx/RelWithDebInfo/384k1ww6/x86_64/CMakeFiles/edit_cache.dir
+/home/aniket/projects/mobile-app/saishacab/android/app/.cxx/RelWithDebInfo/384k1ww6/x86_64/CMakeFiles/rebuild_cache.dir
+/home/aniket/projects/mobile-app/saishacab/android/app/.cxx/RelWithDebInfo/384k1ww6/x86_64/safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir
+/home/aniket/projects/mobile-app/saishacab/android/app/.cxx/RelWithDebInfo/384k1ww6/x86_64/safeareacontext_autolinked_build/CMakeFiles/edit_cache.dir
+/home/aniket/projects/mobile-app/saishacab/android/app/.cxx/RelWithDebInfo/384k1ww6/x86_64/safeareacontext_autolinked_build/CMakeFiles/rebuild_cache.dir

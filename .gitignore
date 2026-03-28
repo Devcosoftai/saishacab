@@ -1,0 +1,35 @@
+cat > .gitignore << 'EOF'
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Android
+android/app/build/
+android/.gradle/
+android/build/
+android/local.properties
+*.keystore
+!debug.keystore
+
+# iOS
+ios/Pods/
+ios/build/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Metro
+.metro-health-check*
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+EOF

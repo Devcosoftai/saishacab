@@ -1,0 +1,1 @@
+/home/aniket/projects/mobile-app/saishacab/android/app/build/intermediates/cxx/RelWithDebInfo/384k1ww6/obj/x86

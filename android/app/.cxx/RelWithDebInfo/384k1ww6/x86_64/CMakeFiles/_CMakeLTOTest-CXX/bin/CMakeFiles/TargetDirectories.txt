@@ -1,0 +1,4 @@
+/home/aniket/projects/mobile-app/saishacab/android/app/.cxx/RelWithDebInfo/384k1ww6/x86_64/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/foo.dir
+/home/aniket/projects/mobile-app/saishacab/android/app/.cxx/RelWithDebInfo/384k1ww6/x86_64/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/boo.dir
+/home/aniket/projects/mobile-app/saishacab/android/app/.cxx/RelWithDebInfo/384k1ww6/x86_64/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/edit_cache.dir
+/home/aniket/projects/mobile-app/saishacab/android/app/.cxx/RelWithDebInfo/384k1ww6/x86_64/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/rebuild_cache.dir
